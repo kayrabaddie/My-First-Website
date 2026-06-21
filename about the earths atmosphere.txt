@@ -1,0 +1,28 @@
+<html>
+<head>
+<title>The Earth's Atmossphere</title>
+</head>
+<body>
+<h1>
+<marquee>The Earth's Atmosphere</marquee>
+</h1>
+<hr>
+<h2>What is Atmosphere?</h2>
+<p><strong>Earth's atmosphere is a protective layer of gases held in place by gravity.</strong>It sheilds life from harmfull solar radiation,reulates temperature and creates weather.
+</p>
+<hr>
+<em>Now we will learn about the 5 different layers of the Atmosphere</em>
+<h2>Tropsosphere</h2>
+<tro></tro>
+</body>
+
+
+
+
+h
+
+
+
+
+
+
